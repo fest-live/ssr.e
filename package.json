@@ -54,7 +54,8 @@
     },
     "dependencies": {
         "@fest-lib/core": ">=0.1.0",
-        "@fest-lib/object": ">=0.1.0"
+        "@fest-lib/object": ">=0.1.0",
+        "skia-canvas": ">=4.0.0"
     },
     "peerDependencies": {
         "@fastify/websocket": ">=10.0.0",
@@ -63,7 +64,7 @@
         "@fest-lib/uniform": ">=0.1.0",
         "@napi-rs/canvas": ">=0.1.0",
         "@xmldom/xmldom": ">=0.8.0",
-        "canvas": ">=2.0.0",
+        "canvas": ">=4.0.0-rc3",
         "css-tree": ">=3.0.0",
         "fastify": ">=4.0.0",
         "jsdom": ">=30.0.1",
@@ -134,8 +135,8 @@
     },
     "devDependencies": {
         "@types/node": ">=26.4.1",
-        "typedoc": ">=0.28.20",
-        "typedoc-plugin-markdown": ">=4.13.0",
+        "typedoc": ">=0.23.25",
+        "typedoc-plugin-markdown": ">=3.17.1",
         "typescript": ">=6.0.3",
         "vite": ">=8.2.2"
     }
