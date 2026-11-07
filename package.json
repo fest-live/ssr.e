@@ -57,21 +57,21 @@
         "@fest-lib/object": ">=0.1.0"
     },
     "peerDependencies": {
+        "@fastify/websocket": ">=10.0.0",
         "@fest-lib/core": ">=0.1.0",
         "@fest-lib/object": ">=0.1.0",
         "@fest-lib/uniform": ">=0.1.0",
+        "@napi-rs/canvas": ">=0.1.0",
+        "@xmldom/xmldom": ">=0.8.0",
+        "canvas": ">=2.0.0",
+        "css-tree": ">=3.0.0",
         "fastify": ">=4.0.0",
+        "jsdom": ">=30.0.1",
+        "node-html-parser": ">=6.0.0",
         "socket.io": ">=4.0.0",
         "socket.io-client": ">=4.0.0",
         "vite": ">=6.0.0",
-        "ws": ">=8.0.0",
-        "@fastify/websocket": ">=10.0.0",
-        "node-html-parser": ">=6.0.0",
-        "jsdom": ">=25.0.0",
-        "@xmldom/xmldom": ">=0.8.0",
-        "css-tree": ">=3.0.0",
-        "@napi-rs/canvas": ">=0.1.0",
-        "canvas": ">=2.0.0"
+        "ws": ">=8.0.0"
     },
     "peerDependenciesMeta": {
         "@fest-lib/uniform": {
@@ -134,9 +134,9 @@
     },
     "devDependencies": {
         "@types/node": ">=26.4.1",
-        "typedoc": "^0.28.20",
-        "typedoc-plugin-markdown": "^4.13.0",
-        "typescript": "^6.0.3",
-        "vite": "^8.2.2"
+        "typedoc": ">=0.28.20",
+        "typedoc-plugin-markdown": ">=4.13.0",
+        "typescript": ">=6.0.3",
+        "vite": ">=8.2.2"
     }
 }
