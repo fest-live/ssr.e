@@ -36,6 +36,7 @@
     "module": "./dist/ssre.js",
     "exports": {
         ".": {
+            "types": "./dist/index.d.ts",
             "import": "./dist/ssre.js",
             "default": "./dist/ssre.js"
         },
@@ -122,8 +123,8 @@
         "dev": "npm run demo",
         "demo": "vite --host 0.0.0.0 --config vite.config.js",
         "watch": "vite build --watch",
-        "build": "vite build --config vite.config.js && npm run docs && npm run docs:md",
-        "build:publish": "FEST_NPM_IMPORTS=1 vite build --config vite.config.js",
+        "build": "vite build --config vite.config.js && npm run docs && npm run docs:md && npm run build:types",
+        "build:publish": "FEST_NPM_IMPORTS=1 vite build --config vite.config.js && npm run build:types",
         "prepack": "npm run build:publish",
         "preview": "vite preview",
         "release": "PUPPETEER_SKIP_DOWNLOAD=1 npm run build:publish && npm publish --access public --ignore-scripts",
@@ -131,7 +132,8 @@
         "docs": "typedoc ./src/index.ts --options ./typedoc.json --out ./docs --tsconfig ./tsconfig.json --excludeExternals --excludePrivate --excludeProtected --skipErrorChecking",
         "docs:clean": "rm -rf ./docs && typedoc --options ./typedoc.json",
         "docs:md": "typedoc --options ./typedoc.md.json",
-        "docs:md:clean": "rm -rf ./docs-md && typedoc --options ./typedoc.md.json"
+        "docs:md:clean": "rm -rf ./docs-md && typedoc --options ./typedoc.md.json",
+        "build:types": "node ../../../scripts/emit-types.mjs ."
     },
     "devDependencies": {
         "@types/node": ">=26.4.1",
@@ -139,5 +141,6 @@
         "typedoc-plugin-markdown": ">=3.17.1",
         "typescript": ">=7.0.2",
         "vite": ">=8.2.4"
-    }
+    },
+    "types": "./dist/index.d.ts"
 }
